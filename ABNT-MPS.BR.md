@@ -141,7 +141,7 @@ O modelo incentiva melhorias constantes e inovação. Empresas buscam evoluir. I
 
 # 10 - Comparação com outros modelos
 ## 10.1 - Comparação com CMMI
-
+O MPS.BR é semelhante ao CMMI, mas mais acessível. Ambos focam em qualidade. Porém, o MPS.BR é mais simples. Facilita a adoção.
 
 
 ## 10.2 - Custos de implementação
