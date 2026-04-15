@@ -146,6 +146,7 @@ O MPS.BR é semelhante ao CMMI, mas mais acessível. Ambos focam em qualidade. P
 
 ## 10.2 - Custos de implementação
 
+O custo do MPS.BR é menor em comparação a outros modelos. Isso permite maior adesão. Empresas menores conseguem implementar. Isso amplia seu uso.
 
 
 ## 10.3 - Adaptação ao contexto brasileiro
